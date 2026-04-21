@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest . --template react --yes)",
+      "Bash(npx create-vite@latest . --template react)",
+      "Read(//c/Users/User/Pictures/**)",
+      "Bash(npx create-vite@latest air-ghana --template react)",
+      "Read(//c/Users/User/AppData/Local/Temp/claude/c--Users-User-Pictures-air-ghana/d58db9db-a597-4425-84df-e845793f4e51/tasks/**)",
+      "PowerShell(Stop-Process -Force)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\User\\Pictures\\air-ghana2"
+    ]
+  }
+}
